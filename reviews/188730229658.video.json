@@ -1,0 +1,13 @@
+{
+  "orientation": "white",
+  "scenes": [
+    {"move": 36, "label": "Moment 1 · What you played", "title": "Black's king gets in", "line": ["g3", "Kf3"], "say": "You have an extra bishop. Watch what happens when you push the pawn in front of your king. Black steps into the square that pawn used to guard, and now attacks it."},
+    {"move": 36, "label": "Moment 1 · Try this", "title": "Keep the king out", "line": ["h4"], "say": "Try pushing the edge pawn instead. Your other pawn stays home and still guards the entry square. This gives you time to use your extra bishop."},
+    {"move": 44, "label": "Moment 2 · What you played", "title": "Count Black's pawn first", "line": ["f5"], "say": "You push your own passed pawn. Look at Black's pawn on the left edge. It needs only two moves to become a queen. And your pawn now blocks your rook from guarding your bishop."},
+    {"move": 44, "label": "Moment 2 · Try this", "title": "Bring the rook back", "line": ["Rg1"], "say": "Bring your rook back to your first rank. Now it can slide across to the corner and stop the pawn. Handle that threat before racing with your own pawn."},
+    {"move": 45, "label": "Moment 3 · What you played", "title": "One move from a queen", "line": ["Rg6"], "say": "Black pushes again and gives you another chance. You lift your rook, but it still cannot reach the corner in time if Black promotes."},
+    {"move": 45, "label": "Moment 3 · Try this", "title": "Cover the corner", "line": ["Rg1"], "say": "Go straight to the first rank. Your rook can now see all the way to the corner where Black wants to promote."},
+    {"move": 45, "label": "Moment 3 · See the result", "title": "Take the new queen", "line": ["Rg1", "a1=Q", "Rxa1"], "say": "If Black queens right away, your rook slides across and takes it."},
+    {"move": 44, "label": "Your next five rapid games", "title": "Count, then name the stop", "say": "Before pushing your own passed pawn, count how many moves your opponent needs to queen. Name the exact move that stops it, and check whether their promotion would come with check."}
+  ]
+}
