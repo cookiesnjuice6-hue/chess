@@ -1,0 +1,12 @@
+{
+  "orientation": "black",
+  "scenes": [
+    {"move": 18, "label": "Move 18 · What you played", "title": "Your queen is in reach", "line": ["Qg6"], "say": "You move your queen away from the white knight. Look one jump ahead. The knight can give check and attack the queen at the same time."},
+    {"move": 18, "label": "Move 18 · Better option", "title": "Offer a queen trade", "line": ["Qf6"], "say": "Slide your queen across to face White's queen directly. Here you offer a trade and stay out of the fork."},
+    {"move": 19, "label": "Move 19 · What you played", "title": "The check comes first", "line": ["f6", "Ne7+"], "say": "White gave you one more turn. You used it to attack the rook with a pawn. But the knight checks you now, so you have to deal with your king first."},
+    {"move": 19, "label": "Move 19 · What happened next", "title": "The knight wins the queen", "line": ["f6", "Ne7+", "Kh7", "Nxg6"], "say": "You step out of check and the knight takes your queen. Your king can take the knight back, but that is a queen for a knight."},
+    {"move": 19, "label": "Move 19 · Try this", "title": "Move your king first", "line": ["Kh7", "Ne7"], "say": "Step your king out of range one move earlier. Now the same knight jump comes without check, and you have time to save the queen."},
+    {"move": 29, "label": "Move 29 · The finish", "title": "Watch the back rank", "line": ["Re5", "Rd8+"], "say": "Later your rook leaves the back rank. White's rook comes all the way in with check, and you get mated on the next move."},
+    {"move": 19, "label": "Your next five rapid games", "title": "Look for checks first", "say": "Before moving your queen or attacking a piece, ask what checks your opponent can give next. If a knight can check you, look for what else it attacks after it jumps."}
+  ]
+}
