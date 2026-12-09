@@ -1,0 +1,71 @@
+{
+  "orientation": "white",
+  "scenes": [
+    {
+      "move": 31,
+      "label": "Move 31 · What you played",
+      "title": "A knight escapes",
+      "line": [
+        "f4",
+        "Ne4"
+      ],
+      "say": "Your pawn attacks the knight, but it can retreat to e four. You already had a stronger way to attack it."
+    },
+    {
+      "move": 31,
+      "label": "Move 31 · Better choice",
+      "title": "Trap the knight",
+      "line": [
+        "h4"
+      ],
+      "say": "Push the h pawn instead. Your f three pawn still controls e four, so the knight on g five has fewer safe squares."
+    },
+    {
+      "move": 36,
+      "label": "Move 36 · What you played",
+      "title": "See the next check",
+      "line": [
+        "fxe6",
+        "Qg3+"
+      ],
+      "say": "You take a pawn, but the black queen moves from e one to g three with check. The knight protects the queen."
+    },
+    {
+      "move": 36,
+      "label": "Move 36 · Better choice",
+      "title": "Defend with your rook",
+      "line": [
+        "Rg4"
+      ],
+      "say": "Move your rook to g four first. Now it can take the queen if she checks on g three. The pawn capture can wait."
+    },
+    {
+      "move": 38,
+      "label": "Move 38 · What you played",
+      "title": "Mate in one",
+      "line": [
+        "Kf1",
+        "Ng3#"
+      ],
+      "say": "Your king steps to f one. The knight jumps to g three and gives checkmate. Knight checks cannot be blocked."
+    },
+    {
+      "move": 38,
+      "label": "Move 38 · Better choice",
+      "title": "You can still draw",
+      "line": [
+        "Kh2",
+        "Qg3+",
+        "Kg1",
+        "Qe3+"
+      ],
+      "say": "Return to h two instead. Black may repeat the queen checks, but the engine evaluates this position as a draw."
+    },
+    {
+      "move": 38,
+      "label": "Next five rapid games",
+      "title": "Checks before moves",
+      "say": "Before committing to a move, name your opponent's possible checks. If moving your king, visualize every knight jump that would check the destination."
+    }
+  ]
+}
