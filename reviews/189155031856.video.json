@@ -1,0 +1,87 @@
+{
+  "orientation": "black",
+  "scenes": [
+    {
+      "move": 14,
+      "label": "Move 14 · What happened",
+      "title": "A knight is hanging",
+      "line": [
+        "Nd6",
+        "Qxd4"
+      ],
+      "say": "White's queen takes the undefended knight on d4."
+    },
+    {
+      "move": 14,
+      "label": "Move 14 · Better choice",
+      "title": "Open the diagonal",
+      "line": [
+        "f5"
+      ],
+      "say": "Moving the pawn opens your bishop's diagonal from g7 to d4, defending the knight."
+    },
+    {
+      "move": 26,
+      "label": "Move 26 · Your choice",
+      "title": "The wrong check",
+      "line": [
+        "Be3+",
+        "Kf1"
+      ],
+      "say": "The bishop checks, but the king escapes to f1. There is a stronger check."
+    },
+    {
+      "move": 26,
+      "label": "Move 26 · Find mate",
+      "title": "Queen check first",
+      "line": [
+        "Qe1+",
+        "Rf1"
+      ],
+      "say": "Check with the queen first. White must block with the rook."
+    },
+    {
+      "move": 26,
+      "label": "Move 26 · Continue",
+      "title": "Force the king back",
+      "line": [
+        "Qe1+",
+        "Rf1",
+        "Be3+",
+        "Kh1"
+      ],
+      "say": "Now the bishop check drives the king to the corner."
+    },
+    {
+      "move": 26,
+      "label": "Move 26 · Finish",
+      "title": "Checkmate",
+      "line": [
+        "Qe1+",
+        "Rf1",
+        "Be3+",
+        "Kh1",
+        "Qxf1#"
+      ],
+      "say": "The queen captures the rook with checkmate. You had a forced win."
+    },
+    {
+      "move": 32,
+      "label": "Move 32 · Danger",
+      "title": "Watch knight checks",
+      "line": [
+        "Kg7",
+        "Nxf6",
+        "Bf4",
+        "Nh5+"
+      ],
+      "say": "Moving the king forward allows the knight and queen to coordinate."
+    },
+    {
+      "move": 26,
+      "label": "Next five games",
+      "title": "Compare every check",
+      "say": "Before committing, compare all available checks for both sides and calculate a forced reply."
+    }
+  ]
+}
